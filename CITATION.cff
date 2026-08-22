@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this continuity snapshot, cite the author and exact version."
+title: "Clear Onyx Exact Kernel: Continuity Snapshot"
+type: software
+authors:
+  - family-names: Coppa
+    given-names: Anthony Vito
+version: 0.1.0
+date-released: 2026-08-22
+abstract: >-
+  A dependency-free executable receipt and bounded reading path for exact
+  algebraic results in the Language Mechanics / Memory Return corpus.
+license: proprietary
+
